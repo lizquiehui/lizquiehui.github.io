@@ -31,7 +31,7 @@
             font-weight: 500;
         }
 
-        /* Nút liên kết Fanpage nổi bật */
+        /* Nút liên kết nổi bật */
         .action-bar {
             margin: 16px 0 22px 0;
             display: flex;
@@ -63,6 +63,36 @@
             transform: translateY(0);
         }
         .fb-fanpage-btn svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        .media-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 18px;
+            background: linear-gradient(135deg, #ff0033 0%, #c80028 100%);
+            color: #ffffff !important;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(255, 0, 51, 0.22);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+        .media-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 0, 51, 0.32);
+            filter: brightness(1.04);
+            text-decoration: none;
+        }
+        .media-btn:active {
+            transform: translateY(0);
+        }
+        .media-btn svg {
             width: 18px;
             height: 18px;
             fill: currentColor;
@@ -183,6 +213,12 @@
             </svg>
             <span>Fanpage Liz QuieHui</span>
         </a>
+        <a class="media-btn" href="https://lizquiehuiyoutube.blogspot.com" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+            <span>Liz Quiehui Media</span>
+        </a>
     </div>
 
     <p><strong>Hoàng Quốc Huy</strong> (còn được biết đến với các tên <strong>Liz QuieHui</strong>, <strong>Huang Guohui</strong>, <strong>Huỳnh Quốc Huy</strong>) là nhà nghiên cứu về phong thủy, dịch học, tôn giáo học và văn hóa phương Đông. Bên cạnh hoạt động nghiên cứu, ông còn tham gia tư vấn văn hóa – phong thủy, sáng tác văn học, hội họa và công nghệ thông tin.</p>
@@ -237,6 +273,7 @@
                     <li><a href="https://trungtamhuyenthuat.blogspot.com/">Dự án Phong thủy</a></li>
                     <li><a href="https://nhathohoanghuy.blogspot.com/">Tuyển tập Thơ Hoàng Huy</a></li>
                     <li><a href="https://lizquiehuivn.forumvi.com/f5-nghe-thuat-hoi-hoa">Tác phẩm Hội họa</a></li>
+                    <li><a href="https://lizquiehuiyoutube.blogspot.com" target="_blank" rel="noopener noreferrer">Liz Quiehui Media</a></li>
                 </ul>
             </div>
             
@@ -261,3 +298,6 @@
 
 </body>
 </html>
+```[cite: 1]
+
+Bạn có muốn giữ cả nút nổi bật ở đầu trang lẫn mục ở chân trang, hay chỉ cần giữ ở một vị trí cụ thể nào không?
