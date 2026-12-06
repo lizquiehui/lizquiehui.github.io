@@ -15,6 +15,27 @@
             padding: 20px;
             background-color: #ffffff;
         }
+
+        /* Khung ảnh chân dung trang trọng ở đầu trang */
+        .profile-hero {
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        .profile-avatar {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .profile-avatar:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+        }
+
         h1 {
             font-size: 2rem;
             font-weight: 600;
@@ -22,6 +43,7 @@
             color: #0366d6;
             border-bottom: 1px solid #eaecef;
             padding-bottom: 10px;
+            text-align: center;
         }
         .subtitle {
             font-size: 1.15rem;
@@ -29,15 +51,17 @@
             margin: 5px 0;
             font-style: italic;
             font-weight: 500;
+            text-align: center;
         }
 
         /* Nút liên kết nổi bật */
         .action-bar {
-            margin: 16px 0 22px 0;
+            margin: 20px 0 25px 0;
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
             align-items: center;
+            justify-content: center;
         }
         .fb-fanpage-btn {
             display: inline-flex;
@@ -193,6 +217,10 @@
 
         /* Tương thích thiết bị di động */
         @media (max-width: 600px) {
+            .profile-avatar {
+                width: 140px;
+                height: 140px;
+            }
             .footer-container {
                 grid-template-columns: 1fr;
                 gap: 25px;
@@ -201,6 +229,11 @@
     </style>
 </head>
 <body>
+
+    <!-- Vị trí ảnh Đại sư Liz Quiehui ở đầu trang -->
+    <div class="profile-hero">
+        <img class="profile-avatar" src="https://i.servimg.com/u/f27/20/56/91/63/unname10.jpg" alt="Đại sư Liz Quiehui - Hoàng Quốc Huy">
+    </div>
 
     <h1>HOÀNG QUỐC HUY (Liz QuieHui – Huang Guohui)</h1>
     <div class="subtitle">Researcher in Religious Studies</div>
